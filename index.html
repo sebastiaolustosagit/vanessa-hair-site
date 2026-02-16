@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanessa Barreto - Cursos e Mentorias para Donas de Salao</title>
+    <meta name="description"
+        content="Mais de 500 alunas em diversos paises. Domine a tecnica, multiplique o lucro e conquiste a liberdade que o seu salao pode te proporcionar.">
+
+    <!-- Fonts: Fraunces (heading) + Outfit (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400;1,9..144,500&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" media="print" onload="this.media='all'">
+
+    <!-- CSS: global -> components -> style -->
+    <link rel="stylesheet" href="/global.css">
+    <link rel="stylesheet" href="/components.css">
+    <link rel="stylesheet" href="/style.css">
+
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+
+    <main>
+
+        <!-- ============================================
+             HERO
+             Arquetipo: Type Hero + Split Assimetrico
+             Constraints: Headline >150px (Tipografia), Earth Tones (Cor), Selective Color (Cor)
+             ============================================ -->
+        <section class="hero" id="hero">
+            <div class="hero__inner">
+                <div class="hero__content">
+                    <span class="hero__badge badge badge-gold">+ de 500 alunas em diversos paises</span>
+                    <h1 class="hero__title">
+                        Domine a tecnica.<br>
+                        <span class="hero__accent">Multiplique o lucro.</span>
+                    </h1>
+                    <p class="hero__subtitle">
+                        Cursos e mentorias para donas de salao que querem liberdade financeira com excelencia tecnica.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#catalogo" class="btn btn-primary">Ver Cursos e Mentorias</a>
+                    </div>
+                    <div class="hero__proof">
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">15+</span>
+                            <span class="hero__stat-label">anos de experiencia</span>
+                        </div>
+                        <div class="hero__stat-divider"></div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">500+</span>
+                            <span class="hero__stat-label">alunas formadas</span>
+                        </div>
+                        <div class="hero__stat-divider"></div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">5+</span>
+                            <span class="hero__stat-label">paises alcancados</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <div class="hero__image-frame">
+                        <div class="hero__image-placeholder">
+                            <!-- Substituir por imagem real depois -->
+                            <span>Foto Vanessa</span>
+                        </div>
+                        <div class="hero__image-accent"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ============================================
+             CATALOGO - CURSOS
+             Arquetipo: Bento Box
+             Constraints: Hover Lift (Interacao), Stagger (Movimento)
+             ============================================ -->
+        <section class="section section-alt" id="catalogo">
+            <div class="container">
+                <div class="catalog__header" data-aos="fade-up">
+                    <span class="badge badge-primary">Catalogo</span>
+                    <h2 class="catalog__title">Cursos e Treinamentos</h2>
+                    <p class="catalog__subtitle">Domine tecnicas que transformam resultados no seu salao</p>
+                    <hr class="divider divider-center">
+                </div>
+
+                <div class="catalog__grid">
+
+                    <!-- Card 1 -->
+                    <article class="card" data-aos="fade-up" data-aos-delay="0">
+                        <div class="card-body">
+                            <span class="badge badge-gold">Treinamento</span>
+                            <h3 class="card__title">Manual dos Cachos Perfeitos</h3>
+                            <p class="card__description">Domine a finalizacao e os cuidados essenciais para entregar
+                                cachos impecaveis e fidelizar clientes.</p>
+                            <div class="card__footer">
+                                <div class="card__price">
+                                    <span class="card__price-currency">R$</span>
+                                    <span class="card__price-value">97</span>
+                                </div>
+                                <a href="/manual-cachos/" class="btn btn-primary btn--sm">Quero o Manual</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-body">
+                            <span class="badge badge-secondary">Lancamento</span>
+                            <h3 class="card__title">Detox Perfeito</h3>
+                            <p class="card__description">Limpeza profunda e desintoxicacao capilar completa para
+                                preparar os fios para transformacoes reais.</p>
+                            <div class="card__footer">
+                                <div class="card__price">
+                                    <span class="card__price-currency">R$</span>
+                                    <span class="card__price-value">97</span>
+                                </div>
+                                <a href="javascript:void(0)" class="btn btn-disabled btn--sm">Em Breve</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-body">
+                            <span class="badge badge-secondary">Curso</span>
+                            <h3 class="card__title">Selamento Perfeito</h3>
+                            <p class="card__description">A tecnica avancada para eliminar o frizz e garantir um brilho
+                                espelhado intenso com alta durabilidade.</p>
+                            <div class="card__footer">
+                                <div class="card__price">
+                                    <span class="card__price-currency">R$</span>
+                                    <span class="card__price-value">197</span>
+                                </div>
+                                <a href="/selamento-perfeito/" class="btn btn-primary btn--sm">Garantir Vaga</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article class="card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card-body">
+                            <span class="badge badge-secondary">Curso</span>
+                            <h3 class="card__title">Soltura de Cachos</h3>
+                            <p class="card__description">Aprenda a tecnica de soltura mais desejada para liberar o
+                                volume e a definicao natural dos fios.</p>
+                            <div class="card__footer">
+                                <div class="card__price">
+                                    <span class="card__price-currency">R$</span>
+                                    <span class="card__price-value">197</span>
+                                </div>
+                                <a href="/soltura-de-cachos/" class="btn btn-primary btn--sm">Me Especializar</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ============================================
+             MENTORIAS
+             Arquetipo: Split Assimetrico
+             Constraints: Card Featured (Efeito), Hover Glow (Interacao)
+             ============================================ -->
+        <section class="section" id="mentorias">
+            <div class="container">
+                <div class="catalog__header" data-aos="fade-up">
+                    <span class="badge badge-gold">Premium</span>
+                    <h2 class="catalog__title">Mentorias</h2>
+                    <p class="catalog__subtitle">Acompanhamento estrategico para quem quer o proximo nivel</p>
+                    <hr class="divider divider-center">
+                </div>
+
+                <div class="mentoring__grid">
+
+                    <!-- Mentoria 1 -->
+                    <article class="card card-featured" data-aos="fade-up" data-aos-delay="0">
+                        <div class="card__ribbon">
+                            <span>Mais Vendida</span>
+                        </div>
+                        <div class="card-body">
+                            <span class="badge badge-gold">Mentoria</span>
+                            <h3 class="card__title">Salao Auto Gerenciavel</h3>
+                            <p class="card__description">Acompanhamento estrategico para donas de salao que buscam
+                                liberdade e lucro real com gestao profissional.</p>
+                            <ul class="card__features">
+                                <li>Gestao financeira aplicada</li>
+                                <li>Equipe autonoma e produtiva</li>
+                                <li>Processos que funcionam sem voce</li>
+                                <li>Acompanhamento individual</li>
+                            </ul>
+                            <div class="card__footer card__footer--mentoring">
+                                <div class="card__price card__price--large">
+                                    <span class="card__price-from">A partir de</span>
+                                    <div>
+                                        <span class="card__price-currency">R$</span>
+                                        <span class="card__price-value">1.497</span>
+                                    </div>
+                                </div>
+                                <a href="#" class="btn btn-gold">Quero Ser Empresaria</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Mentoria 2 -->
+                    <article class="card card-featured" data-aos="fade-up" data-aos-delay="150">
+                        <div class="card-body">
+                            <span class="badge badge-gold">Mentoria</span>
+                            <h3 class="card__title">Efeito Caracois</h3>
+                            <p class="card__description">O acompanhamento premium definitivo para se tornar a maior
+                                referencia tecnica em cabelos cacheados.</p>
+                            <ul class="card__features">
+                                <li>Tecnicas exclusivas avancadas</li>
+                                <li>Posicionamento de autoridade</li>
+                                <li>Aumento real de ticket medio</li>
+                                <li>Suporte direto com Vanessa</li>
+                            </ul>
+                            <div class="card__footer card__footer--mentoring">
+                                <div class="card__price card__price--large">
+                                    <span class="card__price-from">A partir de</span>
+                                    <div>
+                                        <span class="card__price-currency">R$</span>
+                                        <span class="card__price-value">1.997</span>
+                                    </div>
+                                </div>
+                                <a href="#" class="btn btn-gold">Candidatar-se</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ============================================
+             AUTORIDADE
+             Arquetipo: Single Focus
+             Constraints: Counter Animation (Movimento), Selective Color (Cor)
+             ============================================ -->
+        <section class="section section-dark" id="autoridade">
+            <div class="container">
+                <div class="authority">
+                    <div class="authority__content" data-aos="fade-up">
+                        <span class="badge badge-gold">Sobre a Mentora</span>
+                        <h2 class="authority__title">Vanessa Barreto</h2>
+                        <p class="authority__text">
+                            Com mais de 15 anos de experiencia no mercado da beleza, Vanessa e dona de salao de sucesso
+                            e criadora de uma marca propria de produtos capilares. Ja formou mais de 500 profissionais
+                            em diversos paises, transformando a realidade de donas de salao que buscam excelencia
+                            tecnica e liberdade financeira.
+                        </p>
+                    </div>
+                    <div class="authority__stats" data-aos="fade-up" data-aos-delay="200">
+                        <div class="authority__stat-item">
+                            <span class="authority__stat-value" data-count="15">15+</span>
+                            <span class="authority__stat-label">Anos de Experiencia</span>
+                        </div>
+                        <div class="authority__stat-item">
+                            <span class="authority__stat-value" data-count="500">500+</span>
+                            <span class="authority__stat-label">Alunas Formadas</span>
+                        </div>
+                        <div class="authority__stat-item">
+                            <span class="authority__stat-value" data-count="5">5+</span>
+                            <span class="authority__stat-label">Paises Alcancados</span>
+                        </div>
+                        <div class="authority__stat-item">
+                            <span class="authority__stat-value">Propria</span>
+                            <span class="authority__stat-label">Marca de Produtos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ============================================
+             CTA FINAL
+             ============================================ -->
+        <section class="section" id="cta-final">
+            <div class="container">
+                <div class="final-cta" data-aos="fade-up">
+                    <h2 class="final-cta__title">Pronta para transformar seu salao?</h2>
+                    <p class="final-cta__text">Escolha o curso ou mentoria ideal para o seu momento e de o proximo
+                        passo.</p>
+                    <a href="#catalogo" class="btn btn-primary">Ver Todos os Cursos</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__text">Vanessa Barreto &mdash; &copy; 2025 Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+
+    <!-- Scripts: tracking -> AOS -->
+    <script src="/tracking.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 700,
+            once: true,
+            offset: 80,
+            disableMutationObserver: true
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,179 @@
+/* ========================================
+   BUTTONS
+   ======================================== */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 1rem 2rem;
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+        box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+    box-shadow: 0 4px 14px hsla(28, 55%, 35%, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px hsla(28, 55%, 35%, 0.4);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.btn-gold {
+    background: linear-gradient(135deg, var(--gold), hsl(35, 70%, 48%));
+    color: hsl(25, 30%, 12%);
+    box-shadow: 0 4px 14px hsla(40, 80%, 55%, 0.3);
+}
+
+.btn-gold:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px hsla(40, 80%, 55%, 0.4);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+}
+
+.btn-outline:hover {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+    transform: translateY(-2px);
+}
+
+.btn-disabled {
+    background-color: var(--muted);
+    color: var(--muted-foreground);
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+    box-shadow: none;
+}
+
+/* ========================================
+   BADGES
+   ======================================== */
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 9999px;
+    padding: 0.3rem 0.85rem;
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.badge-gold {
+    background: linear-gradient(135deg, var(--gold), hsl(35, 70%, 48%));
+    color: hsl(25, 30%, 12%);
+}
+
+.badge-secondary {
+    background-color: var(--secondary);
+    color: var(--muted-foreground);
+}
+
+.badge-primary {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+}
+
+/* ========================================
+   CARDS
+   ======================================== */
+
+.card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+        box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px hsla(25, 30%, 12%, 0.08);
+}
+
+.card-featured {
+    border-color: var(--gold);
+    box-shadow: 0 4px 20px hsla(40, 80%, 55%, 0.12);
+}
+
+.card-featured:hover {
+    box-shadow: 0 20px 40px hsla(40, 80%, 55%, 0.18);
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+@media (min-width: 640px) {
+    .card-body {
+        padding: 2rem;
+    }
+}
+
+/* ========================================
+   SECTION UTILITIES
+   ======================================== */
+
+.section {
+    padding: 5rem 0;
+    contain: layout paint;
+}
+
+@media (min-width: 768px) {
+    .section {
+        padding: 6.5rem 0;
+    }
+}
+
+.section-alt {
+    background-color: var(--secondary);
+}
+
+.section-dark {
+    background-color: var(--foreground);
+    color: var(--background);
+}
+
+/* ========================================
+   DIVIDER
+   ======================================== */
+
+.divider {
+    width: 3rem;
+    height: 2px;
+    background: linear-gradient(90deg, var(--primary), var(--gold));
+    border: none;
+    margin: 1rem 0;
+}
+
+.divider-center {
+    margin-left: auto;
+    margin-right: auto;
+}

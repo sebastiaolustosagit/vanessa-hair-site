@@ -1,0 +1,1124 @@
+/* ========================================
+   LP SHARED STYLES
+   Estilos compartilhados entre todas as landing pages
+   Arquetipo base: Split Assimetrico (Hero) + Scroll Storytelling
+   ======================================== */
+
+
+/* ========================================
+   URGENCY BAR
+   ======================================== */
+
+.urgency-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    background: linear-gradient(135deg, var(--foreground), hsl(25, 25%, 18%));
+    color: var(--background);
+    text-align: center;
+    padding: 0.6rem 1rem;
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+}
+
+.urgency-bar strong {
+    color: var(--gold);
+    font-weight: 700;
+}
+
+
+/* ========================================
+   LP HERO
+   Arquetipo: Split Assimetrico
+   Constraints: Selective Color (Cor), Earth Tones (Cor)
+   ======================================== */
+
+.lp-hero {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    padding-top: 3rem;
+    background-color: var(--background);
+    position: relative;
+    overflow: hidden;
+}
+
+.lp-hero::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    right: -10%;
+    width: 50%;
+    height: 70%;
+    background: radial-gradient(ellipse, hsla(40, 80%, 55%, 0.05) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.lp-hero>.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    align-items: center;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+    .lp-hero>.container {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 3.5rem;
+        padding-top: 0;
+        padding-bottom: 0;
+        min-height: 100vh;
+    }
+}
+
+.lp-hero__text h1 {
+    font-size: clamp(1.75rem, 4.5vw, 2.75rem);
+    line-height: 1.15;
+    color: var(--foreground);
+    margin-bottom: 1.25rem;
+}
+
+.lp-hero__text .accent {
+    color: var(--primary);
+    font-style: italic;
+}
+
+.lp-hero__sub {
+    font-size: clamp(0.9375rem, 1.2vw, 1.0625rem);
+    color: var(--muted-foreground);
+    line-height: 1.7;
+    margin-bottom: 1.75rem;
+    max-width: 520px;
+}
+
+.lp-hero__price {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.lp-hero__launch {
+    font-size: 0.8125rem;
+    color: var(--muted-foreground);
+    margin-top: 0.75rem;
+    font-weight: 500;
+}
+
+.lp-hero__image {
+    display: flex;
+    justify-content: center;
+}
+
+.lp-hero__image img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 1rem;
+    object-fit: cover;
+}
+
+
+/* ========================================
+   LP CTA BUTTON
+   ======================================== */
+
+.lp-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.1rem 2.25rem;
+    background: linear-gradient(135deg, var(--primary), hsl(25, 50%, 30%));
+    color: var(--primary-foreground);
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: var(--radius);
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+    box-shadow: 0 6px 20px hsla(28, 55%, 35%, 0.3);
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+        box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (max-width: 480px) {
+    .lp-cta {
+        font-size: 0.8125rem;
+        padding: 1rem 1.25rem;
+        letter-spacing: 0.01em;
+    }
+}
+
+.lp-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px hsla(28, 55%, 35%, 0.4);
+}
+
+.lp-cta:active {
+    transform: translateY(0);
+}
+
+
+/* ========================================
+   PRICE ELEMENTS
+   ======================================== */
+
+.price-old {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1rem;
+    color: var(--muted-foreground);
+    text-decoration: line-through;
+    font-weight: 400;
+}
+
+.price-new {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    font-weight: 700;
+    color: var(--primary);
+    line-height: 1;
+}
+
+.price-label {
+    display: block;
+    font-size: 0.875rem;
+    color: var(--muted-foreground);
+    margin-bottom: 0.35rem;
+    font-weight: 500;
+}
+
+.price-installment {
+    display: block;
+    font-size: 0.8125rem;
+    color: var(--muted-foreground);
+    margin-top: 0.35rem;
+    font-weight: 400;
+}
+
+.price-daily {
+    font-size: 0.875rem;
+    color: var(--muted-foreground);
+    margin-top: 0.75rem;
+    line-height: 1.6;
+}
+
+.price-from {
+    font-size: 0.875rem;
+    color: var(--muted-foreground);
+    text-decoration: line-through;
+}
+
+
+/* ========================================
+   WAVE DIVIDER
+   ======================================== */
+
+.wave-divider {
+    line-height: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.wave-divider svg {
+    display: block;
+    width: 100%;
+    height: 50px;
+}
+
+@media (min-width: 768px) {
+    .wave-divider svg {
+        height: 70px;
+    }
+}
+
+
+/* ========================================
+   AUTHORITY STRIP
+   Arquetipo: Editorial
+   ======================================== */
+
+.lp-authority-strip {
+    background-color: var(--foreground);
+    color: var(--background);
+    padding: 4rem 0;
+}
+
+.lp-authority-strip__title {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--background);
+}
+
+.lp-authority-strip__content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+    .lp-authority-strip__content {
+        grid-template-columns: auto 1fr;
+        gap: 3rem;
+    }
+}
+
+.lp-authority-strip__photo img,
+.lp-authority-strip__hero-photo img {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 1rem;
+    margin: 0 auto;
+    display: block;
+}
+
+.lp-authority-strip__hero-photo {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .lp-authority-strip__hero-photo {
+        display: block;
+    }
+
+    .lp-authority-strip__content {
+        grid-template-columns: auto auto 1fr;
+    }
+}
+
+.lp-authority-strip__stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+}
+
+.lp-authority-strip__stats .stat-item {
+    text-align: center;
+    padding: 1.25rem 0.75rem;
+    border: 1px solid hsla(40, 80%, 55%, 0.15);
+    border-radius: var(--radius);
+    background: hsla(40, 80%, 55%, 0.04);
+}
+
+.lp-authority-strip__stats .stat-number {
+    display: block;
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 0.2rem;
+}
+
+.lp-authority-strip__stats .stat-label {
+    font-size: 0.6875rem;
+    color: hsl(35, 15%, 55%);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 500;
+}
+
+.lp-authority-strip__bio {
+    font-size: 0.9375rem;
+    line-height: 1.8;
+    color: hsl(35, 15%, 65%);
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+/* ========================================
+   LP DESCRIPTION
+   ======================================== */
+
+.lp-description {
+    background-color: var(--foreground);
+    color: var(--background);
+    padding: 4rem 0;
+}
+
+.lp-description__box {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.lp-description__box h2 {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    color: var(--background);
+    margin-bottom: 1rem;
+}
+
+.lp-description__box p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: hsl(35, 15%, 65%);
+}
+
+
+/* ========================================
+   BENEFITS
+   Arquetipo: Balanced Grid
+   ======================================== */
+
+.lp-benefits {
+    padding: 5rem 0;
+    background-color: var(--background);
+}
+
+.lp-benefits__title {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--foreground);
+}
+
+.lp-benefits__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+    .lp-benefits__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 1.75rem;
+    }
+}
+
+.benefit-card {
+    padding: 2rem;
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+        box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.benefit-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px hsla(25, 30%, 12%, 0.06);
+}
+
+.benefit-card__icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, hsla(40, 80%, 55%, 0.12), hsla(28, 55%, 35%, 0.08));
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.benefit-card__icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+.benefit-card h3 {
+    font-size: 1.0625rem;
+    color: var(--foreground);
+    margin-bottom: 0.5rem;
+    line-height: 1.3;
+}
+
+.benefit-card p {
+    font-size: 0.9375rem;
+    color: var(--muted-foreground);
+    line-height: 1.65;
+}
+
+
+/* ========================================
+   BENEFITS EXPANDED (stacked)
+   Arquetipo: Scroll Storytelling
+   ======================================== */
+
+.lp-benefits-expanded {
+    background-color: var(--foreground);
+    color: var(--background);
+    padding: 5rem 0;
+}
+
+.lp-benefits-expanded__title {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--background);
+}
+
+.benefit-block {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1.5rem;
+    align-items: flex-start;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 1.75rem 0;
+    border-bottom: 1px solid hsla(40, 80%, 55%, 0.1);
+}
+
+.benefit-block:last-child {
+    border-bottom: none;
+}
+
+.benefit-block__icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: hsla(40, 80%, 55%, 0.1);
+    color: var(--gold);
+    flex-shrink: 0;
+}
+
+.benefit-block__icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.benefit-block__text h3 {
+    font-size: 1.125rem;
+    color: var(--background);
+    margin-bottom: 0.5rem;
+}
+
+.benefit-block__text p {
+    font-size: 0.9375rem;
+    line-height: 1.75;
+    color: hsl(35, 15%, 60%);
+}
+
+
+/* ========================================
+   PROBLEM SECTION
+   Arquetipo: Single Focus
+   ======================================== */
+
+.lp-problem {
+    padding: 5rem 0;
+    background-color: var(--background);
+}
+
+.lp-problem__title {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    text-align: center;
+    margin-bottom: 2.5rem;
+    color: var(--foreground);
+}
+
+.lp-problem__story {
+    max-width: 700px;
+    margin: 0 auto 2.5rem;
+}
+
+.lp-problem__story p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--muted-foreground);
+    margin-bottom: 1rem;
+}
+
+.lp-problem__story strong {
+    color: var(--foreground);
+}
+
+.lp-problem__errors {
+    max-width: 700px;
+    margin: 0 auto 2.5rem;
+    padding: 2rem;
+    background-color: var(--secondary);
+    border-radius: var(--radius);
+    border-left: 4px solid var(--primary);
+}
+
+.lp-problem__lead {
+    font-family: 'Fraunces', serif;
+    font-size: 1.0625rem;
+    font-weight: 600;
+    color: var(--foreground);
+    margin-bottom: 1rem;
+}
+
+.lp-problem__errors ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+}
+
+.lp-problem__errors li {
+    font-size: 0.9375rem;
+    color: var(--foreground);
+    padding-left: 1.5rem;
+    position: relative;
+    line-height: 1.5;
+}
+
+.lp-problem__errors li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.5rem;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: var(--primary);
+}
+
+.lp-problem__relief {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.lp-problem__relief p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--muted-foreground);
+    margin-bottom: 0.75rem;
+}
+
+.lp-problem__highlight {
+    font-family: 'Fraunces', serif;
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--primary);
+    font-style: italic;
+    text-align: center;
+    padding: 1.5rem;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+
+/* ========================================
+   QUALIFICATION
+   Arquetipo: Split Vertical
+   ======================================== */
+
+.lp-qualification {
+    padding: 4rem 0;
+    background-color: var(--secondary);
+}
+
+.lp-qualification__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+    .lp-qualification__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+}
+
+.lp-qualification__yes,
+.lp-qualification__no {
+    padding: 2rem;
+    border-radius: var(--radius);
+}
+
+.lp-qualification__yes {
+    background-color: var(--card);
+    border: 1px solid hsla(40, 80%, 55%, 0.25);
+}
+
+.lp-qualification__no {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+}
+
+.lp-qualification__yes h3,
+.lp-qualification__no h3 {
+    font-size: 1.125rem;
+    margin-bottom: 1.25rem;
+    color: var(--foreground);
+}
+
+.lp-qualification__yes ul,
+.lp-qualification__no ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.lp-qualification__yes li,
+.lp-qualification__no li {
+    font-size: 0.9375rem;
+    line-height: 1.55;
+    padding-left: 1.75rem;
+    position: relative;
+    color: var(--foreground);
+}
+
+.lp-qualification__yes li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.35rem;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold), var(--primary));
+}
+
+.lp-qualification__no li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.35rem;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--border);
+}
+
+
+/* ========================================
+   LP OFFER
+   Arquetipo: Single Focus + Contained Center
+   ======================================== */
+
+.lp-offer {
+    background-color: var(--foreground);
+    color: var(--background);
+    padding: 5rem 0;
+}
+
+.lp-offer__pricing {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.lp-offer__card {
+    padding: 2.5rem 2rem;
+    border: 1px solid hsla(40, 80%, 55%, 0.2);
+    border-radius: 1rem;
+    background: hsla(40, 80%, 55%, 0.03);
+    margin-bottom: 1.5rem;
+}
+
+.lp-offer__card-lead {
+    font-size: 1rem;
+    color: hsl(35, 15%, 65%);
+    margin-bottom: 1rem;
+}
+
+.lp-offer__card .price-new {
+    color: var(--gold);
+}
+
+.lp-offer__card .price-label {
+    color: hsl(35, 15%, 55%);
+}
+
+.lp-offer__card .price-installment {
+    color: hsl(35, 15%, 55%);
+}
+
+.lp-offer__card .price-daily {
+    color: hsl(35, 15%, 55%);
+}
+
+.lp-offer__access {
+    font-size: 0.8125rem;
+    color: hsl(35, 15%, 55%);
+    margin-top: 0.75rem;
+}
+
+.lp-offer__warning {
+    font-size: 0.75rem;
+    color: hsl(35, 15%, 45%);
+    margin-top: 0.5rem;
+    font-style: italic;
+}
+
+.product-name {
+    font-size: 0.8125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: hsl(35, 15%, 55%);
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.product-title {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 1.25rem;
+}
+
+
+/* ========================================
+   LP GUARANTEE
+   ======================================== */
+
+.lp-guarantee {
+    padding: 4rem 0;
+    background-color: var(--secondary);
+}
+
+.lp-guarantee__content {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.lp-offer__seal {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    background: hsla(40, 80%, 55%, 0.06);
+}
+
+.lp-offer__seal-inner {
+    text-align: center;
+}
+
+.lp-offer__seal .days {
+    display: block;
+    font-family: 'Fraunces', serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--gold);
+    line-height: 1;
+}
+
+.lp-offer__seal .label {
+    font-size: 0.625rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted-foreground);
+    font-weight: 600;
+}
+
+.lp-guarantee__content h3 {
+    font-size: 1.5rem;
+    color: var(--foreground);
+    margin-bottom: 0.5rem;
+}
+
+.lp-guarantee__subtitle {
+    font-size: 1rem;
+    color: var(--primary);
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+}
+
+.lp-guarantee__content p {
+    font-size: 0.9375rem;
+    line-height: 1.75;
+    color: var(--muted-foreground);
+    margin-bottom: 0.75rem;
+}
+
+.lp-guarantee__bold {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    color: var(--foreground);
+    font-style: italic;
+}
+
+
+/* ========================================
+   LP AUTHORITY
+   ======================================== */
+
+.lp-authority {
+    padding: 5rem 0;
+    background-color: var(--secondary);
+}
+
+.lp-authority>.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    align-items: center;
+    max-width: 900px;
+}
+
+@media (min-width: 768px) {
+    .lp-authority>.container {
+        grid-template-columns: 1fr auto;
+        gap: 3.5rem;
+    }
+}
+
+.lp-authority__text h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    margin-bottom: 1.25rem;
+    color: var(--foreground);
+}
+
+.lp-authority__text p {
+    font-size: 0.9375rem;
+    line-height: 1.8;
+    color: var(--muted-foreground);
+    margin-bottom: 0.75rem;
+}
+
+.lp-authority__image img {
+    max-width: 300px;
+    border-radius: 1rem;
+    margin: 0 auto;
+}
+
+
+/* ========================================
+   LP FAQ
+   ======================================== */
+
+.lp-faq {
+    padding: 5rem 0;
+    background-color: var(--background);
+}
+
+.lp-faq__title {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    text-align: center;
+    margin-bottom: 2.5rem;
+    color: var(--foreground);
+}
+
+.faq-list {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.faq-item {
+    border-bottom: 1px solid var(--border);
+}
+
+.faq-item__question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 1.25rem 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--foreground);
+    text-align: left;
+    gap: 1rem;
+    transition: color 0.2s ease;
+}
+
+.faq-item__question:hover {
+    color: var(--primary);
+}
+
+.faq-item__question .arrow {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    color: var(--muted-foreground);
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.faq-item.active .faq-item__question .arrow {
+    transform: rotate(180deg);
+}
+
+.faq-item__answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+        padding 0.3s ease;
+    padding: 0;
+}
+
+.faq-item.active .faq-item__answer {
+    max-height: 400px;
+    padding-bottom: 1.25rem;
+}
+
+.faq-item__answer p {
+    font-size: 0.9375rem;
+    line-height: 1.75;
+    color: var(--muted-foreground);
+}
+
+
+/* ========================================
+   LP CTA FINAL
+   ======================================== */
+
+.lp-cta-final {
+    padding: 5rem 0;
+    background: linear-gradient(145deg, var(--secondary), var(--background));
+    text-align: center;
+}
+
+.lp-cta-final__story {
+    max-width: 700px;
+    margin: 0 auto 3rem;
+}
+
+.lp-cta-final__story h2 {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    color: var(--foreground);
+    margin-bottom: 1.25rem;
+}
+
+.lp-cta-final__story p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--muted-foreground);
+    margin-bottom: 0.75rem;
+}
+
+.lp-cta-final__punchline {
+    font-family: 'Fraunces', serif;
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--primary);
+    font-style: italic;
+    margin-top: 1.5rem;
+}
+
+.lp-cta-final__transform {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--muted-foreground);
+}
+
+.lp-cta-final__box {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    background-color: var(--card);
+    box-shadow: 0 8px 32px hsla(25, 30%, 12%, 0.06);
+}
+
+.lp-cta-final__price {
+    margin-bottom: 1.25rem;
+}
+
+.lp-cta-final__checks {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.lp-cta-final__checks li {
+    font-size: 0.875rem;
+    color: var(--foreground);
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.lp-cta-final__checks li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.35rem;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold), var(--primary));
+}
+
+.lp-cta-final__sub {
+    font-size: 0.8125rem;
+    color: var(--muted-foreground);
+    margin-top: 0.75rem;
+}
+
+
+/* ========================================
+   LP FOOTER
+   ======================================== */
+
+.lp-footer {
+    padding: 2rem 0;
+    text-align: center;
+    border-top: 1px solid var(--border);
+}
+
+.lp-footer p {
+    font-size: 0.8125rem;
+    color: var(--muted-foreground);
+}
+
+
+/* ========================================
+   SOCIAL PROOF (oculto)
+   ======================================== */
+
+.lp-social-proof__title {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.lp-social-proof__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.testimonial-placeholder {
+    padding: 2rem;
+    background-color: var(--secondary);
+    border-radius: var(--radius);
+    border: 1px dashed var(--border);
+    text-align: center;
+}
+
+.testimonial-placeholder p {
+    font-size: 0.875rem;
+    color: var(--muted-foreground);
+    margin-bottom: 0.5rem;
+}
+
+.testimonial-placeholder span {
+    font-size: 0.75rem;
+    color: var(--muted-foreground);
+    font-style: italic;
+}
